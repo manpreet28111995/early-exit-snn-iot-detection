@@ -1,0 +1,23 @@
+\begin{table}[t]
+\caption{Operation counts, proxy energy and accuracy per flow, mean over nine devices}\label{tab:exit}
+\footnotesize
+\begin{tabular*}{\textwidth}{@{\extracolsep\fill}lccccccc}
+\toprule
+Configuration & Step & MACs & ACs & nJ & Macro-F1 & TPR@1\%FPR & Disagr. \\
+\midrule
+MLP & n/a & 22336 & 0 & 102.7 & 0.7859 & 0.9922 & n/a \\
+\midrule
+SNN fixed $T$=1 & 1.00 & 13440 & 2498 & 64.1 & 0.7527 & 0.9989 & 9.40\% \\
+SNN fixed $T$=2 & 2.00 & 13440 & 5689 & 66.9 & 0.7744 & 0.9994 & 5.85\% \\
+SNN fixed $T$=4 & 4.00 & 13440 & 12105 & 72.7 & 0.7849 & 0.9994 & 2.59\% \\
+SNN fixed $T$=8 & 8.00 & 13440 & 24930 & 84.3 & 0.7882 & 0.9994 & 1.31\% \\
+SNN fixed $T$=16 & 16.00 & 13440 & 50552 & 107.3 & 0.7872 & 0.9994 & 0.00\% \\
+\midrule
+SNN exit $\varepsilon$=0.5\% & 6.52 & 13440 & 19709 & 79.6 & 0.7839 & 0.9994 & 0.46\% \\
+SNN exit $\varepsilon$=1\% & 5.85 & 13440 & 17516 & 77.6 & 0.7817 & 0.9993 & 0.99\% \\
+SNN exit $\varepsilon$=2\% & 5.20 & 13440 & 15415 & 75.7 & 0.7786 & 0.9993 & 1.74\% \\
+SNN exit $\varepsilon$=5\% & 4.33 & 13440 & 12592 & 73.2 & 0.7703 & 0.9991 & 3.83\% \\
+\botrule
+\end{tabular*}
+\footnotetext{Exit rows use the margin rule with calibration on withheld training blocks. Step: mean exit step. nJ: proxy energy at $4.6$ pJ per MAC and $0.9$ pJ per AC. Disagr.: share of flows whose decision differs from step $T$=16.}
+\end{table}

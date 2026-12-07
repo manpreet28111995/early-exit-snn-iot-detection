@@ -1,0 +1,20 @@
+\begin{table}[t]
+\caption{Leave-one-device-out results, mean (SD) over nine devices}\label{tab:main}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep\fill}lccccc}
+\toprule
+Method & Macro-F1 (11) & Binary F1 & MCC & TPR@1\%FPR & Benign recall \\
+\midrule
+SNN per-step, $T$=16 & 0.787 (0.042) & 0.994 (0.009) & 0.988 (0.018) & 0.9994 (0.0007) & 0.984 (0.032) \\
+SNN final-step, $T$=16 & 0.789 (0.041) & 0.994 (0.007) & 0.989 (0.014) & 0.9992 (0.0012) & 0.986 (0.025) \\
+SNN final-step, $T$=8 & 0.788 (0.041) & 0.992 (0.013) & 0.985 (0.025) & 0.9995 (0.0007) & 0.980 (0.044) \\
+SNN final-step, $T$=4 & 0.785 (0.039) & 0.993 (0.011) & 0.986 (0.021) & 0.9993 (0.0007) & 0.981 (0.037) \\
+MLP & 0.786 (0.042) & 0.991 (0.017) & 0.982 (0.033) & 0.9922 (0.0221) & 0.974 (0.058) \\
+LightGBM & 0.821 (0.088) & 0.997 (0.004) & 0.994 (0.009) & 0.9997 (0.0008) & 0.997 (0.003) \\
+Random forest & 0.834 (0.058) & 0.997 (0.005) & 0.994 (0.009) & 0.9999 (0.0001) & 0.990 (0.017) \\
+Autoencoder & n/a & 0.370 (0.149) & 0.097 (0.197) & 0.0615 (0.1763) & 0.839 (0.121) \\
+\botrule
+\end{tabular*}
+\footnotetext{Scores are averaged over three seeds within each device, then summarised over devices. AUPRC with attack as positive class is at least 0.9999 for every supervised model. The autoencoder yields no class labels, so its 11-class score is not defined.}
+\end{table}

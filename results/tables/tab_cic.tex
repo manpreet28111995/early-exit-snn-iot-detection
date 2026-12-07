@@ -1,0 +1,20 @@
+\begin{table}[t]
+\caption{Held-out attack family detection on CIC-IoT-2023 subsample, TPR@1\%FPR}\label{tab:cic}
+\footnotesize
+\begin{tabular*}{\textwidth}{@{\extracolsep\fill}lcccc}
+\toprule
+Held-out family & SNN per-step & SNN final-step & MLP & LightGBM \\
+\midrule
+BruteForce & 0.242 & 0.224 & 0.260 & 0.275 \\
+DDoS & 1.000 & 1.000 & 1.000 & 1.000 \\
+DoS & 1.000 & 1.000 & 1.000 & 1.000 \\
+Mirai & 1.000 & 1.000 & 1.000 & 1.000 \\
+Recon & 0.341 & 0.298 & 0.314 & 0.302 \\
+Spoofing & 0.080 & 0.084 & 0.083 & 0.085 \\
+Web-based & 0.216 & 0.216 & 0.226 & 0.185 \\
+\midrule
+Mean (SD) & 0.554 (0.424) & 0.546 (0.429) & 0.554 (0.422) & 0.549 (0.427) \\
+\botrule
+\end{tabular*}
+\footnotetext{Family absent from training; the next family in the list is the calibration family. Mean over three seeds.}
+\end{table}

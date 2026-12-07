@@ -1,0 +1,17 @@
+\begin{table}[t]
+\caption{Ablation of encoding, loss and horizon, nine devices, seed 0}\label{tab:ablation}
+\footnotesize
+\begin{tabular*}{\textwidth}{@{\extracolsep\fill}lccccc}
+\toprule
+Variant & Energy (nJ) & Macro-F1 & Binary F1 & TPR@1\%FPR & Benign recall \\
+\midrule
+Direct, per-step, $T$=16 & 107.2 & 0.788 & 0.993 & 0.9994 & 0.981 \\
+Direct, final-step, $T$=16 & 107.3 & 0.788 & 0.994 & 0.9988 & 0.984 \\
+Poisson, per-step, $T$=16 & 150.2 & 0.648 & 0.980 & 0.9878 & 0.956 \\
+Poisson, final-step, $T$=16 & 143.8 & 0.660 & 0.981 & 0.9885 & 0.961 \\
+Direct, per-step, $T$=8 & 84.4 & 0.786 & 0.993 & 0.9994 & 0.980 \\
+Direct, per-step, $T$=32 & 152.6 & 0.788 & 0.994 & 0.9995 & 0.984 \\
+\botrule
+\end{tabular*}
+\footnotetext{Energy is the proxy at the full horizon. With Poisson input the first layer is counted as accumulations.}
+\end{table}

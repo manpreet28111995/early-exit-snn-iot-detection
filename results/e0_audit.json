@@ -1,0 +1,65 @@
+{
+ "total_rows": 7062606,
+ "dup_within_file_f64": 157779,
+ "dup_within_file_f32": 1846799,
+ "dup_pct_f64": 2.23,
+ "dup_pct_f32": 26.15,
+ "unique_rows_global": 2482676,
+ "dup_rows_global_pct": 64.85,
+ "hash_groups_spanning_devices": 1871053,
+ "rows_in_groups_spanning_devices": 6408420,
+ "hash_groups_spanning_classes": 0,
+ "rows_in_groups_spanning_classes": 0,
+ "groups_benign_and_attack": 0,
+ "sample_raw_rows_seen_in_other_device_pct": 87.49,
+ "sample_raw_seen_other_pct_by_class": {
+  "benign": 0.0,
+  "gafgyt_combo": 98.9,
+  "gafgyt_junk": 99.0,
+  "gafgyt_scan": 98.9,
+  "gafgyt_tcp": 99.0,
+  "gafgyt_udp": 98.9,
+  "mirai_ack": 95.3,
+  "mirai_scan": 95.9,
+  "mirai_syn": 95.1,
+  "mirai_udp": 95.2,
+  "mirai_udpplain": 94.8
+ },
+ "autocorr_median_over_files": {
+  "ac_lag1": 0.732,
+  "ac_lag10": 0.244,
+  "ac_lag100": 0.046,
+  "ac_lag1000": -0.001
+ },
+ "sample": {
+  "n_raw": 178000,
+  "n_after": 175532,
+  "n_within_device_dups_removed": 2468,
+  "seen_other_pct": 87.43
+ },
+ "sample_rows_per_class": {
+  "benign": 17823,
+  "gafgyt_combo": 18000,
+  "gafgyt_junk": 18000,
+  "gafgyt_scan": 18000,
+  "gafgyt_tcp": 16701,
+  "gafgyt_udp": 17008,
+  "mirai_ack": 14000,
+  "mirai_scan": 14000,
+  "mirai_syn": 14000,
+  "mirai_udp": 14000,
+  "mirai_udpplain": 14000
+ },
+ "sample_rows_per_device": {
+  "Danmini_Doorbell": 21745,
+  "Ecobee_Thermostat": 21754,
+  "Ennio_Doorbell": 11627,
+  "Philips_B120N10_Baby_Monitor": 21758,
+  "Provision_PT_737E_Security_Camera": 21727,
+  "Provision_PT_838_Security_Camera": 21727,
+  "Samsung_SNH_1011_N_Webcam": 11761,
+  "SimpleHome_XCS7_1002_WHT_Security_Camera": 21731,
+  "SimpleHome_XCS7_1003_WHT_Security_Camera": 21702
+ },
+ "sample_benign_share_pct": 10.15
+}

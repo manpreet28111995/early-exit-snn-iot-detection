@@ -1,0 +1,1 @@
+{"rows_raw": 1342314, "rows_conflict": 95503, "rows_after": 1186451, "n_features": 39, "per_class": {"Benign": 199065, "BruteForce": 13049, "DDoS": 351889, "DoS": 153745, "Mirai": 149309, "Recon": 199396, "Spoofing": 95364, "Web-based": 24634}}

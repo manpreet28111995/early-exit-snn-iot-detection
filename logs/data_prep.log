@@ -1,0 +1,11 @@
+files 89
+0 6 s
+10 33 s
+20 62 s
+30 85 s
+40 108 s
+50 136 s
+60 163 s
+70 179 s
+80 210 s
+sample (178000, 115) classes ['benign', 'gafgyt_combo', 'gafgyt_junk', 'gafgyt_scan', 'gafgyt_tcp', 'gafgyt_udp', 'mirai_ack', 'mirai_scan', 'mirai_syn', 'mirai_udp', 'mirai_udpplain'] time 234
